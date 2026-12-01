@@ -1,15 +1,15 @@
 librosa==1.0.1
 pytorch-lightning==2.6.6
 lightning==2.6.6
-transformers==5.22.2
+transformers==5.24.1
 moviepy==2.2.1
-numpy==2.5.4
-openai==3.50.0
-opencv-python==5.0.0.93
+numpy==2.5.5
+openai==3.60.0
+opencv-python==5.1.0.95
 openpyxl==3.1.5
 pandas==3.1.1
 pydub==0.25.1
-PyYAML==6.0.3
+PyYAML==6.0.4
 replicate==1.0.7
 requests==2.34.2
 resampy==0.4.3
@@ -20,7 +20,7 @@ json-repair
 ruamel.yaml
 InquirerPy
 autocorrect-py
-ctranslate2==4.9.0
+ctranslate2==4.9.1
 edge-tts
 
 demucs[dev] @ git+https://github.com/adefossez/demucs
